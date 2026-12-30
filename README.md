@@ -24,7 +24,25 @@ After:
 
 ## Install
 
-* Clone the source code into your sublime text's package folder
+* Clone the source code into your sublime text's package folder, such as "~/Library/Application\ Support/Sublime\ Text/Packages/"
+
+* Setup key bindding command like
+```json
+[
+    {
+        "keys": ["super+shift+u"],
+        "command": "chinese_characters_to_unicode"
+    },
+    {
+        "keys": ["super+shift+i"],
+        "command": "unicode_to_chinese_characters"
+    },
+    {
+        "keys": ["super+shift+j"],
+        "command": "unicode_to_chinese_and_json_decode"
+    }
+]
+```
 
 
 ## Usage
